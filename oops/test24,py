@@ -1,0 +1,13 @@
+import json
+
+player = {"name": "Virat", "runs": 82, "balls": 55}
+
+player_json = json.dumps(player)
+print(player_json)
+print(type(player_json))
+
+player_json = '{"name": "Virat", "runs": 82, "balls": 55}'
+print(type(player_json))
+
+player = json.loads(player_json)
+print(player["runs"])

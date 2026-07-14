@@ -1,0 +1,4 @@
+Preserving Function Metadata
+
+Functions in Python has metadata that can be accessed using the __name__ and __doc__ attributes.
+

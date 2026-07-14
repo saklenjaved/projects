@@ -1,0 +1,20 @@
+{
+    "teams": [
+        "SoBo Mumbai Falcons",
+        "North Mumbai Panthers"
+    ],
+    "teamInfo": [
+        {
+            "name": "North Mumbai Panthers",
+            "shortname": "NMP",
+            "img": "https://h.cricapi.com/img/icon512.png"
+        },
+        {
+            "name": "Sobo Mumbai Falcons",
+            "shortname": "SMF",
+            "img": "https://h.cricapi.com/img/icon512.png"
+        }
+    ],
+    "matchType": "t20",
+    "status": "SoBo Mumbai Falcons won by 7 wkts"
+}

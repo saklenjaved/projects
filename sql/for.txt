@@ -1,0 +1,7 @@
+for
+sql
+json
+api
+
+
+python > sql > data > for > list of dict > json.dumps > 

@@ -1,0 +1,5 @@
+Rohit 45
+Virat 82
+Gill 0
+Rahul 34
+Hardik 11
